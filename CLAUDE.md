@@ -2,7 +2,7 @@
 
 GitHub Pages で公開している職務経歴書サイト。素の HTML + Tailwind CSS（CDN）で構成。
 
-公開 URL: https://daikimorita.github.io/resume/
+公開 URL: https://daikimorita.github.io/
 
 ## 作業時の注意
 

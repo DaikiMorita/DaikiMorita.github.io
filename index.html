@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>森田大樹 - 職務経歴書</title>
+  <title>森田大樹 — AI・DXコンサルタント</title>
+  <meta name="description" content="森田大樹 / Daiki Morita のポートフォリオ。AI・DXコンサルタント。生成AI活用・ローコード業務改善・データ分析・教育を企画から実装まで一気通貫で。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -19,33 +20,289 @@
             ink: '#1a1a1a',
             muted: '#6b7280',
             accent: '#0f766e',
+            'accent-dark': '#115e59',
+            'accent-tint': '#f0fdfa',
           },
         },
       },
     };
   </script>
   <style>
-    body {
-      font-feature-settings: "palt";
-    }
+    html { scroll-behavior: smooth; scrollbar-width: none; -ms-overflow-style: none; }
+    html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
+    body { font-feature-settings: "palt"; }
+    section[id] { scroll-margin-top: 5rem; }
     @media print {
       .no-print { display: none !important; }
       body { background: white !important; }
-      main { box-shadow: none !important; max-width: none !important; padding: 0 !important; margin: 0 !important; }
+      .print-plain { box-shadow: none !important; border: none !important; }
       section { break-inside: avoid; }
     }
   </style>
 </head>
 <body class="bg-slate-50 text-ink antialiased">
-  <main class="max-w-3xl mx-auto bg-white shadow-sm my-0 sm:my-12 p-8 sm:p-14">
 
-    <header class="border-b border-slate-200 pb-8 mb-10">
-      <h1 class="text-4xl font-bold tracking-tight mb-2">森田大樹</h1>
-      <p class="text-muted text-sm">Daiki Morita — 職務経歴書</p>
-      <p class="text-muted text-xs mt-3">最終更新日 2026年5月6日</p>
+  <!-- 固定ナビ -->
+  <nav class="no-print sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-6 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="font-semibold tracking-tight text-base">森田大樹</a>
+      <div class="hidden md:flex items-center gap-6 text-sm text-muted">
+        <a href="#about" class="hover:text-accent transition-colors">About</a>
+        <a href="#value" class="hover:text-accent transition-colors">提供価値</a>
+        <a href="#experience" class="hover:text-accent transition-colors">実績</a>
+        <a href="#works" class="hover:text-accent transition-colors">Works</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-4xl mx-auto bg-white shadow-sm sm:my-12 print-plain">
+
+    <!-- ヒーロー -->
+    <header id="top" class="px-6 sm:px-14 pt-14 pb-12 border-b border-slate-200">
+      <p class="text-accent text-xs font-semibold tracking-widest uppercase mb-4">AI・DX Consultant</p>
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-2">森田大樹</h1>
+      <p class="text-muted text-sm mb-6">Daiki Morita</p>
+      <p class="text-lg sm:text-xl leading-relaxed font-medium max-w-2xl mb-8">
+        データサイエンスを土台に、生成AI活用を「企画・実装・教育」まで一気通貫で。
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://x.com/DaikiMorita_X" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white text-sm font-medium px-4 py-2.5 rounded-lg transition-colors">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X（ビジネス）
+        </a>
+        <a href="https://zenn.dev/dmorita" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 border border-slate-300 hover:border-accent hover:text-accent text-sm font-medium px-4 py-2.5 rounded-lg transition-colors">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M.264 23.771h4.984c.264 0 .498-.147.645-.352L19.614.874c.176-.293-.029-.645-.381-.645h-4.72c-.235 0-.44.117-.557.323L.03 23.361c-.088.176.029.41.234.41zm18.487-.176l5.249-8.487c.176-.293-.029-.645-.381-.645h-4.279c-.235 0-.44.117-.557.323l-5.249 8.487c-.176.293.029.645.381.645h4.279c.235 0 .44-.117.557-.323z"/></svg>
+          Zenn
+        </a>
+        <a href="https://github.com/DaikiMorita" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 border border-slate-300 hover:border-accent hover:text-accent text-sm font-medium px-4 py-2.5 rounded-lg transition-colors">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub
+        </a>
+      </div>
+      <p class="text-muted text-xs mt-4">ご連絡は X（ビジネス）のDMへお気軽に。</p>
     </header>
 
-    <section class="mb-12">
+    <!-- About -->
+    <section id="about" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">About</h2>
+      <div class="space-y-4 text-sm sm:text-base leading-relaxed max-w-2xl">
+        <p>九州大学・東京工業大学で情報理工を学び、ショウジョウバエ視覚系の研究で IEEE 等の賞を受賞。LINEヤフーでのビッグデータ基盤開発、マネーフォワード Lab でのデータサイエンスを経て、現在はスキルアップNeXt で AI・DX 領域のコンサルティングと開発をリードしています。</p>
+        <p>分析・開発・教育・マネジメントを一人称で横断できるのが強み。講座・セミナー講師としての登壇は100回を超え、生成AIプロダクトの開発リーダーや、AI/DX コンサルティング・開発チームのマネージャーを務めています。</p>
+      </div>
+    </section>
+
+    <!-- 提供価値 -->
+    <section id="value" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-6">提供価値</h2>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="border border-slate-200 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-accent-tint text-accent flex items-center justify-center mb-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true"><path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z"/></svg>
+          </div>
+          <h3 class="font-semibold mb-1.5">生成AI活用の推進</h3>
+          <p class="text-sm text-muted leading-relaxed">企画・PoC から本番リリースまで伴走。AIエージェント、Microsoft Copilot Studio の活用設計・実装。</p>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-accent-tint text-accent flex items-center justify-center mb-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true"><path d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z"/></svg>
+          </div>
+          <h3 class="font-semibold mb-1.5">ローコード業務改善</h3>
+          <p class="text-sm text-muted leading-relaxed">Microsoft Power Platform による業務プロセスの自動化と、現場の内製化を支援。</p>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-accent-tint text-accent flex items-center justify-center mb-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true"><path d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></svg>
+          </div>
+          <h3 class="font-semibold mb-1.5">データ分析・機械学習</h3>
+          <p class="text-sm text-muted leading-relaxed">アプリログ等の分析・統計・可視化。Python / AWS を用いたデータサイエンス。</p>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-5">
+          <div class="w-9 h-9 rounded-lg bg-accent-tint text-accent flex items-center justify-center mb-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true"><path d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5"/></svg>
+          </div>
+          <h3 class="font-semibold mb-1.5">教育・人材育成</h3>
+          <p class="text-sm text-muted leading-relaxed">eラーニング開発、講師・セミナー登壇（100回超）、チームマネジメントによる後任育成。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 実績・職務経歴 -->
+    <section id="experience" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-6">実績・職務経歴</h2>
+
+      <article class="mb-8">
+        <div class="flex justify-between items-baseline mb-1 flex-wrap gap-x-4">
+          <h3 class="font-semibold text-base">株式会社スキルアップNeXt</h3>
+          <span class="text-muted text-xs tabular-nums">2022年5月 – 現在</span>
+        </div>
+        <p class="text-sm text-muted mb-3">デジタルテクノロジー部門 開発ユニット 伴走支援・開発支援グループ マネージャー</p>
+        <ul class="text-sm list-disc list-inside space-y-1.5 marker:text-slate-300 leading-relaxed">
+          <li>講師・セミナー登壇は<strong class="font-semibold">100回超</strong>。AI/DX 領域の eラーニング開発チームをリード。</li>
+          <li>生成AI を用いた Web サービスの開発リーダーとして、業務委託パートナー<strong class="font-semibold">最大5名</strong>を束ねリリースを達成。</li>
+          <li>eラーニング自動生成システム（台本・音声の自動生成、スライド画像と音声を連結した動画自動作成）を内製し、社内の開発標準に。</li>
+          <li>2025年11月より AI/DX コンサルティング・開発チームのマネージャー（チームマネージャー最高グレード）。生成AI／AIエージェント／Copilot Studio をテーマにした案件を推進。</li>
+        </ul>
+      </article>
+
+      <article class="mb-8">
+        <div class="flex justify-between items-baseline mb-1 flex-wrap gap-x-4">
+          <h3 class="font-semibold text-base">株式会社マネーフォワード</h3>
+          <span class="text-muted text-xs tabular-nums">2019年11月 – 2022年3月</span>
+        </div>
+        <p class="text-sm text-muted mb-3">Money Forward Lab 特別研究員（業務委託）</p>
+        <ul class="text-sm list-disc list-inside space-y-1.5 marker:text-slate-300 leading-relaxed">
+          <li>アプリケーションデータを用いたデータサイエンス業務（機械学習・統計）。</li>
+          <li>Python・AWS を用いた分析・モデリング。</li>
+        </ul>
+      </article>
+
+      <article>
+        <div class="flex justify-between items-baseline mb-1 flex-wrap gap-x-4">
+          <h3 class="font-semibold text-base">LINE ヤフー株式会社</h3>
+          <span class="text-muted text-xs tabular-nums">2018年4月 – 2019年10月</span>
+        </div>
+        <p class="text-sm text-muted mb-3">メディアプラットホーム開発本部 エンジニア</p>
+        <ul class="text-sm list-disc list-inside space-y-1.5 marker:text-slate-300 leading-relaxed">
+          <li>サーバーサイドアプリケーション開発（Java、Python、Tableau）。</li>
+          <li>ビッグデータ基盤の開発と分析（Hadoop、Hive、NiFi）。</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Works -->
+    <section id="works" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-6">Works — 個人開発・創作</h2>
+      <div class="grid sm:grid-cols-2 gap-5">
+
+        <!-- Ayla -->
+        <article class="border border-slate-200 rounded-xl p-6 flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg">Ayla</h3>
+            <span class="text-[11px] font-medium text-accent bg-accent-tint px-2 py-0.5 rounded">個人開発 / 生成AI</span>
+          </div>
+          <p class="text-sm font-medium mb-2">全部 AI の「読むラジオ」</p>
+          <p class="text-sm text-muted leading-relaxed mb-4 flex-1">AIキャラクターたちが“広場”で自律的におしゃべり。あなたが見ていない間も会話が続きます。無料・ログイン / アプリDL 不要、PC・Mobile 対応でリンクを開くだけ。</p>
+          <div class="flex flex-wrap gap-3 text-sm">
+            <a href="https://ayla.zone" target="_blank" rel="noopener" class="text-accent hover:text-accent-dark font-medium hover:underline">ayla.zone</a>
+            <a href="https://x.com/ayla_zone" target="_blank" rel="noopener" class="text-muted hover:text-accent">@ayla_zone</a>
+            <a href="https://x.com/2Zyuragi" target="_blank" rel="noopener" class="text-muted hover:text-accent">@2Zyuragi</a>
+          </div>
+        </article>
+
+        <!-- Lamina Qualica -->
+        <article class="border border-slate-200 rounded-xl p-6 flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold text-lg">Lamina Qualica</h3>
+            <span class="text-[11px] font-medium text-accent bg-accent-tint px-2 py-0.5 rounded">個人創作 / 哲学</span>
+          </div>
+          <p class="text-sm font-medium mb-2">“意識”をテーマにした創作活動</p>
+          <p class="text-sm text-muted leading-relaxed mb-4 flex-1">こころの哲学における意識をテーマに、フリーペーパー・意識検定・LINEスタンプなどを制作。文学フリマ東京／ZINEフェス等に出展。</p>
+          <div class="flex flex-wrap gap-3 text-sm">
+            <a href="https://lamina-qualica.site" target="_blank" rel="noopener" class="text-accent hover:text-accent-dark font-medium hover:underline">lamina-qualica.site</a>
+            <a href="https://x.com/lamina_qualica" target="_blank" rel="noopener" class="text-muted hover:text-accent">@lamina_qualica</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 発信 -->
+    <section id="writing" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">発信・登壇</h2>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-baseline gap-3">
+          <span class="text-muted shrink-0 w-20">登壇</span>
+          <span>AI/DX 領域の講座・セミナー講師として<strong class="font-semibold">100回超</strong>の登壇。</span>
+        </li>
+        <li class="flex items-baseline gap-3">
+          <span class="text-muted shrink-0 w-20">記事</span>
+          <span>Zenn にて技術記事を執筆 — <a href="https://zenn.dev/dmorita" target="_blank" rel="noopener" class="text-accent hover:text-accent-dark hover:underline">@dmorita</a></span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- スキル -->
+    <section id="skills" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">スキル</h2>
+      <dl class="space-y-4 text-sm">
+        <div class="grid grid-cols-[7rem_1fr] sm:grid-cols-[9rem_1fr] gap-x-4">
+          <dt class="text-muted">マネジメント</dt>
+          <dd>ピープルマネジメント、AI/DX プロジェクト推進、要件定義、チームビルディング</dd>
+        </div>
+        <div class="grid grid-cols-[7rem_1fr] sm:grid-cols-[9rem_1fr] gap-x-4">
+          <dt class="text-muted">AI・データ</dt>
+          <dd>機械学習、統計、生成AI 活用、AIエージェント、データ分析・可視化</dd>
+        </div>
+        <div class="grid grid-cols-[7rem_1fr] sm:grid-cols-[9rem_1fr] gap-x-4">
+          <dt class="text-muted">開発</dt>
+          <dd>Python、サーバーサイド開発、API 設計、AWS、Microsoft Power Platform / Copilot Studio</dd>
+        </div>
+        <div class="grid grid-cols-[7rem_1fr] sm:grid-cols-[9rem_1fr] gap-x-4">
+          <dt class="text-muted">教育</dt>
+          <dd>eラーニング開発、講師・セミナー登壇、教材開発</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 資格・表彰・学歴 -->
+    <section id="credentials" class="px-6 sm:px-14 py-12 border-b border-slate-200">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-6">資格・表彰・学歴</h2>
+      <div class="grid sm:grid-cols-2 gap-x-10 gap-y-8">
+
+        <div>
+          <h3 class="font-medium text-xs text-muted uppercase tracking-wider mb-3">資格</h3>
+          <ul class="space-y-2 text-sm">
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2023年7月</span><span>Google Cloud — Professional Cloud Architect</span></li>
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2021年11月</span><span>Microsoft AI-102（Azure AI Solution）</span></li>
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2021年5月</span><span>Google Cloud — Professional Data Engineer</span></li>
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2021年2月</span><span>AWS Certified Machine Learning – Specialty</span></li>
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2020年9月</span><span>Microsoft AI-100（Azure AI Solution）</span></li>
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2020年9月</span><span>Microsoft Certified Trainer（2020–2021）</span></li>
+            <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">—</span><span>基本情報技術者</span></li>
+          </ul>
+        </div>
+
+        <div class="space-y-8">
+          <div>
+            <h3 class="font-medium text-xs text-muted uppercase tracking-wider mb-3">表彰</h3>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <div>IEEE Computational Intelligence Society Japan Chapter Young Researcher Award</div>
+                <div class="text-muted text-xs mt-0.5">2018年 — ショウジョウバエ視覚系の多重安定性解析</div>
+              </li>
+              <li>
+                <div>脳学際研究部門 第1回公開シンポジウム 最優秀ポスター発表</div>
+                <div class="text-muted text-xs mt-0.5">2017年 — ショウジョウバエ視覚系の多重安定性解析</div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-medium text-xs text-muted uppercase tracking-wider mb-3">学歴</h3>
+            <ul class="space-y-2 text-sm">
+              <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2018年3月</span><span>東京工業大学 情報理工学院 卒業</span></li>
+              <li class="flex gap-3"><span class="text-muted tabular-nums shrink-0 w-20">2016年3月</span><span>九州大学 工学部 卒業</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-medium text-xs text-muted uppercase tracking-wider mb-3">語学</h3>
+            <ul class="space-y-2 text-sm">
+              <li class="flex gap-3"><span class="text-muted shrink-0 w-20">TOEIC</span><span>955 点（2017年2月）</span></li>
+              <li class="flex gap-3"><span class="text-muted shrink-0 w-20">IELTS</span><span>Academic Band Score 6（2018年3月）</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 基本情報 -->
+    <section id="profile" class="px-6 sm:px-14 py-12 border-b border-slate-200">
       <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">基本情報</h2>
       <dl class="grid grid-cols-[7rem_1fr] gap-y-3 gap-x-4 text-sm">
         <dt class="text-muted">氏名</dt>
@@ -57,189 +314,33 @@
       </dl>
     </section>
 
-    <section class="mb-12">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">職務要約</h2>
-      <div class="space-y-5 text-sm leading-relaxed">
-        <div>
-          <h3 class="font-semibold mb-2">2019年11月 – 2022年3月</h3>
-          <p>フリーランスとして Web アプリケーション開発、データ分析業務（to C 向けアプリケーションのログデータのデータサイエンス業務）、AI/DX 系講座の教材開発および講師業務を実施。</p>
-        </div>
-        <div>
-          <h3 class="font-semibold mb-2">2022年5月 – 現在</h3>
-          <p class="mb-3">スキルアップNeXt のチームリーダーに着任。機械学習／統計／生成AI／Microsoft Power Platform／プランニングといった AI/DX 領域の e ラーニング開発チームを管理。</p>
-          <p class="mb-3">ピープルマネジメントを行いつつ、自身も DX/AI 領域の講座・セミナー講師として登壇。週 2–3 回ペースで登壇する場合もあり、登壇回数は 100 回を超える。</p>
-          <p class="mb-3">生成 AI を用いた Web サービスの開発リーダーも兼任。業務委託パートナーを最大 5 名束ね、無事リリースまで達成。</p>
-          <p class="mb-3">並行して生成 AI を用いた業務改善にも取り組み、e ラーニング自動作成システム（台本・音声自動生成、スライド画像と音声を連結して動画を自動作成）を業務の傍らに開発。現在の e ラーニング開発の標準となっている。</p>
-          <p>e ラーニング開発の標準化と講師・セミナー業務の後任育成を受け、2025年11月より AI/DX 系コンサルティングおよびシステム開発チームのマネージャーに着任（2026年3月時点でチームマネージャー最高グレード）。生成AI／AI エージェント／データ分析／Microsoft Copilot Studio をテーマにした開発案件を推進中。</p>
-        </div>
+    <!-- Contact -->
+    <section id="contact" class="px-6 sm:px-14 py-12">
+      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">Contact</h2>
+      <p class="text-sm text-muted mb-5 max-w-2xl">お仕事のご相談・ご連絡は X（ビジネス）の DM へお気軽にどうぞ。</p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://x.com/DaikiMorita_X" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white text-sm font-medium px-4 py-2.5 rounded-lg transition-colors">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X でDMを送る
+        </a>
+        <a href="https://zenn.dev/dmorita" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 border border-slate-300 hover:border-accent hover:text-accent text-sm font-medium px-4 py-2.5 rounded-lg transition-colors">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M.264 23.771h4.984c.264 0 .498-.147.645-.352L19.614.874c.176-.293-.029-.645-.381-.645h-4.72c-.235 0-.44.117-.557.323L.03 23.361c-.088.176.029.41.234.41zm18.487-.176l5.249-8.487c.176-.293-.029-.645-.381-.645h-4.279c-.235 0-.44.117-.557.323l-5.249 8.487c-.176.293.029.645.381.645h4.279c.235 0 .44-.117.557-.323z"/></svg>
+          Zenn
+        </a>
+        <a href="https://github.com/DaikiMorita" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 border border-slate-300 hover:border-accent hover:text-accent text-sm font-medium px-4 py-2.5 rounded-lg transition-colors">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          GitHub
+        </a>
       </div>
     </section>
 
-    <section class="mb-12">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">スキル</h2>
-      <dl class="space-y-4 text-sm">
-        <div class="grid grid-cols-[8rem_1fr] gap-x-4">
-          <dt class="text-muted">マネジメント</dt>
-          <dd>ピープルマネジメント、AI/DX プロジェクト推進、要件定義</dd>
-        </div>
-        <div class="grid grid-cols-[8rem_1fr] gap-x-4">
-          <dt class="text-muted">AI・データ</dt>
-          <dd>機械学習、統計、生成 AI 活用、データ分析・可視化</dd>
-        </div>
-        <div class="grid grid-cols-[8rem_1fr] gap-x-4">
-          <dt class="text-muted">開発</dt>
-          <dd>Python、サーバーサイド開発、API 設計、Microsoft Power Platform / Copilot Studio</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="mb-12">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">職務経歴</h2>
-
-      <article class="mb-8">
-        <div class="flex justify-between items-baseline mb-1 flex-wrap gap-x-4">
-          <h3 class="font-semibold text-base">株式会社スキルアップNeXt</h3>
-          <span class="text-muted text-xs tabular-nums">2022年5月 – 現在</span>
-        </div>
-        <p class="text-sm text-muted mb-3">デジタルテクノロジー部門 開発ユニット 伴走支援・開発支援グループ マネージャー（2025年11月〜継続中）</p>
-        <p class="text-sm mb-4">システムコンサルタントとして、Microsoft Power Platform や生成 AI の活用推進を担当。</p>
-
-        <div class="text-sm space-y-3">
-          <div>
-            <h4 class="font-medium text-xs text-muted uppercase tracking-wider mb-2">業務内容</h4>
-            <ul class="list-disc list-inside space-y-1 marker:text-slate-300">
-              <li>Microsoft Power Platform: 業務プロセスの自動化</li>
-              <li>Copilot Studio: 開発支援ツールの導入</li>
-              <li>コンサルタント: クライアントの要件分析</li>
-              <li>システム構築: アプリケーションの設計・実装</li>
-              <li>ピープルマネジメント: チームのパフォーマンス向上</li>
-              <li>生成 AI 活用推進: 新技術の導入促進</li>
-              <li>ノーコード・プロコード: 開発手法の選定支援</li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="font-medium text-xs text-muted uppercase tracking-wider mb-2">活かした経験・スキル</h4>
-            <ul class="list-disc list-inside space-y-1 marker:text-slate-300">
-              <li>ツール: Microsoft Power Platform、Copilot Studio</li>
-              <li>技術: 生成 AI、ノーコード・プロコード、Python、サーバーサイド</li>
-              <li>スキル: システム構築、ピープルマネジメント</li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="font-medium text-xs text-muted uppercase tracking-wider mb-2">成果</h4>
-            <ul class="list-disc list-inside space-y-1 marker:text-slate-300">
-              <li>Microsoft Power Platform を活用した業務効率化</li>
-              <li>生成 AI を導入し、業務改善を推進</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="mb-8">
-        <div class="flex justify-between items-baseline mb-1 flex-wrap gap-x-4">
-          <h3 class="font-semibold text-base">株式会社マネーフォワード</h3>
-          <span class="text-muted text-xs tabular-nums">2019年11月 – 2022年3月</span>
-        </div>
-        <p class="text-sm text-muted mb-3">Money Forward Lab 特別研究員（業務委託）</p>
-        <ul class="text-sm list-disc list-inside space-y-1 marker:text-slate-300">
-          <li>アプリケーションデータを用いたデータサイエンス業務</li>
-          <li>機械学習・統計</li>
-          <li>Python・AWS</li>
-        </ul>
-      </article>
-
-      <article class="mb-2">
-        <div class="flex justify-between items-baseline mb-1 flex-wrap gap-x-4">
-          <h3 class="font-semibold text-base">LINE ヤフー株式会社</h3>
-          <span class="text-muted text-xs tabular-nums">2018年4月 – 2019年10月</span>
-        </div>
-        <p class="text-sm text-muted mb-3">メディアプラットホーム開発本部 エンジニア（2018年10月〜2019年10月）</p>
-        <ul class="text-sm list-disc list-inside space-y-1 marker:text-slate-300">
-          <li>サーバーサイドアプリケーション開発（Java、Tableau、Python）</li>
-          <li>ビッグデータ基盤の開発と分析（Hadoop、Hive、NiFi）</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="mb-12">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">学歴</h2>
-      <ol class="space-y-3">
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2018年3月</div>
-          <div>東京工業大学 情報理工学院 卒業</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2016年3月</div>
-          <div>九州大学 工学部 卒業</div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="mb-12">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">表彰</h2>
-      <ol class="space-y-4">
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2018年</div>
-          <div>
-            <div>IEEE Computational Intelligence Society Japan Chapter Young Researcher Award</div>
-            <div class="text-muted text-xs mt-0.5">ショウジョウバエ視覚系の多重安定性解析</div>
-          </div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2017年</div>
-          <div>
-            <div>脳学際研究部門 第1回公開シンポジウム 最優秀ポスター発表</div>
-            <div class="text-muted text-xs mt-0.5">ショウジョウバエ視覚系の多重安定性解析</div>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="mb-12">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">資格</h2>
-      <ol class="space-y-3">
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2023年7月</div>
-          <div>Google Cloud Certified — Professional Cloud Architect</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2021年11月</div>
-          <div>Microsoft AI-102 — Designing and Implementing a Microsoft Azure AI Solution</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2021年5月</div>
-          <div>Google Cloud Professional Data Engineer</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2021年2月</div>
-          <div>AWS Certified Machine Learning – Specialty</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2020年9月</div>
-          <div>Microsoft AI-100 — Designing and Implementing an Azure AI Solution</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">2020年9月</div>
-          <div>Microsoft Certified Trainer（2020–2021）</div>
-        </li>
-        <li class="grid grid-cols-[10rem_1fr] gap-x-4 text-sm">
-          <div class="text-muted tabular-nums">—</div>
-          <div>情報処理技術者（基本情報技術者）</div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="mb-4">
-      <h2 class="text-xs font-semibold tracking-widest text-accent uppercase mb-5">語学力</h2>
-      <dl class="grid grid-cols-[7rem_1fr] gap-y-3 gap-x-4 text-sm">
-        <dt class="text-muted">英語</dt>
-        <dd>基礎会話</dd>
-        <dt class="text-muted">TOEIC</dt>
-        <dd>955 点（2017年2月）</dd>
-        <dt class="text-muted">IELTS</dt>
-        <dd>Academic Band Score 6（2018年3月）</dd>
-      </dl>
-    </section>
+    <footer class="px-6 sm:px-14 py-8 border-t border-slate-200 flex justify-between items-center text-xs text-muted">
+      <span>© 2026 森田大樹</span>
+      <span>最終更新日 2026年7月1日</span>
+    </footer>
 
   </main>
 </body>
